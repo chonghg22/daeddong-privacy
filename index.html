@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>대똥여지도 개인정보처리방침</title>
+<style>
+:root{color-scheme:light dark;--bg:#fff;--fg:#222;--sub:#555;--line:#e2e2e2;--link:#0b57d0}
+@media(prefers-color-scheme:dark){:root{--bg:#161616;--fg:#ececec;--sub:#b5b5b5;--line:#383838;--link:#8ab4f8}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.7 -apple-system,"Apple SD Gothic Neo","Noto Sans KR",Roboto,sans-serif;word-break:keep-all;overflow-wrap:anywhere;-webkit-text-size-adjust:100%}
+main{max-width:42rem;margin:0 auto;padding:24px 20px 64px}
+h1{font-size:1.6rem;line-height:1.3;margin:0 0 16px}
+h2{font-size:1.25rem;line-height:1.4;margin:40px 0 12px;padding-top:24px;border-top:1px solid var(--line)}
+h3{font-size:1.05rem;margin:28px 0 8px}
+p{margin:12px 0}
+ul{margin:8px 0;padding-left:1.2em}
+li{margin:6px 0}
+li ul{color:var(--sub)}
+a{color:var(--link)}
+</style>
+</head>
+<body>
+<main>
+<h1>개인정보처리방침</h1>
+<p><strong>대똥여지도</strong>(이하 "앱")가 어떤 정보를 왜 쓰고, 어디로 보내며, 언제 지우는지 안내합니다.</p>
+<p>시행일: 2026년 12월 27일</p>
+<h2>1. 먼저 알아 두실 내용</h2>
+<ul>
+<li>회원 가입이 없습니다. 이름, 전화번호, 이메일을 묻지 않습니다.
+</li>
+<li>위치 권한을 허용하면 현재 위치에서 가까운 화장실을 찾습니다. 허용하지 않아도 지도를 움직여 찾을 수 있습니다.
+</li>
+<li>화장실을 찾을 때 지도 가운데의 좌표를 서버로 보냅니다.
+</li>
+<li>앱을 고치고 개선하기 위해 사용 기록을 모읍니다.
+</li>
+<li>광고는 Google AdMob이, 지도는 네이버 지도가 보여 줍니다. 이 과정에서 두 서비스로도 정보가 전달됩니다.
+</li>
+<li>"내 화장실"에 적은 이름, 메모, 위치는 휴대폰에만 저장합니다.
+</li></ul>
+<h2>2. 어떤 정보를 왜 쓰나요</h2>
+<h3>2-1. 위치</h3>
+<ul>
+<li><strong>정보</strong>: 휴대폰의 현재 위치, 지도 가운데의 좌표, 검색 반경
+</li>
+<li><strong>쓰는 이유</strong>: 주변 공중화장실을 찾고 지도에 표시하기 위해서입니다.
+</li>
+<li><strong>방식</strong>: 현재 위치는 위치 권한을 허용한 경우에만 씁니다. 화장실을 찾을 때는 지도 가운데의 좌표와 반경을 화장실 정보 서버(Supabase)로 보냅니다. 지도가 현재 위치로 이동하면 이 좌표는 현재 위치와 같습니다.
+</li>
+<li><strong>보관</strong>: 앱은 이 좌표를 휴대폰에 저장하지 않고 사용 기록에도 넣지 않습니다. 다만 서버의 접속 기록에는 포함될 수 있습니다. 접속 기록의 보관 기간은 2-4에 있습니다.
+</li></ul>
+<h3>2-2. 앱 사용 기록</h3>
+<ul>
+<li><strong>정보</strong>
+<ul>
+<li>앱을 연 시각, 처음 열었는지, 설치한 지 며칠쯤 되었는지, 다시 방문했는지
+</li>
+<li>위치 권한을 허용했는지, 첫 화면에서 고른 방법과 찾은 결과
+</li>
+<li>첫 지도 조회의 성공 여부, 걸린 시간의 구간, 찾은 화장실 수의 구간, 오류 종류
+</li>
+<li>지도 핀 누름, 상세 화면 열기, 길 안내에 고른 앱, 즐겨찾기 추가와 삭제
+</li>
+<li>내 화장실을 추가하거나 삭제했다는 사실
+</li>
+<li>운영체제 종류(Android), 앱 버전(1.0.0+13 버전부터)
+</li>
+<li>접속한 국가: IP 주소로 추정합니다.
+</li>
+<li>설치 ID: 앱이 처음 만드는 무작위 값입니다. 휴대폰 고유번호나 광고 ID가 아닙니다.
+</li></ul>
+</li>
+<li><strong>쓰는 이유</strong>: 사용 통계를 내고, 오류를 찾고, 기능을 개선하기 위해서입니다.
+</li>
+<li><strong>방식</strong>: 운영자가 직접 관리하는 통계 서버로 자동 전송됩니다. 서버는 IP 주소로 국가를 추정하고 방문을 구분하는 값을 만듭니다. 사용 기록에 IP 주소 자체는 저장하지 않습니다.
+</li>
+<li><strong>넣지 않는 정보</strong>: 위치 좌표, 화장실 이름과 주소, 내 화장실의 내용, 광고 ID, 휴대폰 모델. 내 화장실을 추가하거나 삭제한 기록에는 설치 ID도 넣지 않습니다.
+</li>
+<li><strong>보관</strong>: 기록한 날부터 1년 동안 보관합니다.
+</li>
+<li><strong>끄는 방법</strong>: 지금은 앱에 사용 기록만 끄는 기능이 없습니다. 전송을 원하지 않으면 앱을 삭제해 주세요.
+</li></ul>
+<h3>2-3. 화장실 정보 제보</h3>
+<ul>
+<li><strong>정보</strong>: 화장실 번호와 이름, 제보 유형, 직접 적은 내용(선택, 500자까지)
+</li>
+<li><strong>쓰는 이유</strong>: 화장실 정보를 확인하고 고치기 위해서입니다.
+</li>
+<li><strong>방식</strong>: "제출"을 누를 때만 화장실 정보 서버(Supabase)로 보냅니다. 설치 ID는 함께 보내지 않습니다. 이름이나 연락처 같은 개인정보는 적지 말아 주세요.
+</li>
+<li><strong>보관</strong>: 제보한 날부터 1년 동안 보관합니다.
+</li></ul>
+<h3>2-4. 서버 접속 정보</h3>
+<ul>
+<li><strong>정보</strong>: IP 주소, 접속 시각, 운영체제 종류와 버전
+</li>
+<li><strong>쓰는 이유</strong>: 화장실 정보와 제보를 주고받고, 서버를 안전하게 운영하기 위해서입니다.
+</li>
+<li><strong>방식</strong>: 화장실 정보 서버(Supabase)에 접속할 때 자동으로 전달됩니다.
+</li>
+<li><strong>보관</strong>: Supabase가 이용 요금제에 따라 정한 기간 동안 보관합니다. Supabase는 이 기간을 1일에서 90일로 안내합니다.
+</li></ul>
+<h3>2-5. 광고</h3>
+<ul>
+<li><strong>정보</strong>: 광고 ID, 앱 세트 ID(같은 개발자의 앱을 묶어 구분하는 값), 기기에 로그인한 계정과 관련된 식별자(해당하는 경우), IP 주소, 앱 실행과 누름 같은 이용 정보, 앱과 광고 기능의 성능 및 오류 정보
+</li>
+<li><strong>쓰는 이유</strong>: 광고를 보여 주고, 광고 성과를 분석하고, 부정 이용을 막기 위해서입니다.
+</li>
+<li><strong>방식</strong>: Google AdMob이 자동으로 모읍니다. IP 주소로 대략적인 위치를 추정할 수 있습니다. 앱은 휴대폰의 현재 위치를 광고 요청에 넣지 않습니다.
+</li>
+<li><strong>보관</strong>: Google이 정한 기간을 따릅니다. <a href="https://policies.google.com/privacy?hl=ko">Google 개인정보처리방침</a>
+</li></ul>
+<h3>2-6. 지도</h3>
+<ul>
+<li><strong>정보</strong>: IP 주소, 휴대폰 모델, Android 버전, 앱 이름과 버전, 화면에 표시할 지도 영역
+</li>
+<li><strong>쓰는 이유</strong>: 지도를 보여 주고 지도 서비스의 이용 자격을 확인하기 위해서입니다. 네이버는 이용 정보를 지도 서비스의 운영과 품질 개선에도 쓸 수 있습니다.
+</li>
+<li><strong>방식</strong>: 지도를 표시할 때 네이버 지도 기능이 자동으로 보냅니다.
+</li>
+<li><strong>보관</strong>: 네이버클라우드와 네이버가 정한 기간을 따릅니다. <a href="https://privacy.navercloudcorp.com/ko/ncp/PrivacyPolicy/ncp-p">네이버클라우드 개인정보처리방침</a>, <a href="https://policy.naver.com/policy/privacy.html">네이버 개인정보처리방침</a>
+</li></ul>
+<h3>2-7. 휴대폰에 저장하는 정보</h3>
+<ul>
+<li><strong>즐겨찾기한 공중화장실</strong>: 휴대폰에 저장합니다. Google 백업에 포함될 수 있습니다.
+</li>
+<li><strong>설치 ID, 설치일, 마지막으로 연 날, 실행 횟수, 앱 평가를 요청한 기록</strong>: 휴대폰에 저장합니다. Google 백업에 포함될 수 있습니다.
+</li>
+<li><strong>내 화장실의 이름, 메모, 위치</strong>: 휴대폰에만 저장하고 Google 백업에서 제외합니다. 앱을 삭제하거나 휴대폰을 바꾸면 되살릴 수 없습니다.
+</li></ul>
+<p>즐겨찾기 목록과 내 화장실의 내용은 운영자의 서버로 보내지 않습니다. 휴대폰에서 Google 백업을 켰다면 앱을 다시 설치할 때 즐겨찾기와 설치 ID가 복원될 수 있습니다.</p>
+<h2>3. 어디로 보내나요</h2>
+<p>아래 회사의 서버로 정보가 전달되며, 일부는 외국에 있습니다. 모두 앱을 쓰는 동안 인터넷으로 전송됩니다.</p>
+<h3>Supabase Pte. Ltd.</h3>
+<ul>
+<li><strong>보내는 정보</strong>: 위치(2-1), 제보(2-3), 접속 정보(2-4)
+</li>
+<li><strong>맡기는 일</strong>: 화장실 정보 조회, 제보 저장
+</li>
+<li><strong>국가</strong>: 인도(데이터베이스), 유럽연합(접속 기록)
+</li>
+<li><strong>보관 기간</strong>: 제보는 1년, 접속 기록은 2-4에 적은 기간
+</li>
+<li><strong>연락처와 방침</strong>: privacy@supabase.io, <a href="https://supabase.com/privacy">Supabase 방침</a>
+</li></ul>
+<h3>Cloudflare, Inc.</h3>
+<ul>
+<li><strong>보내는 정보</strong>: 앱 사용 기록(2-2)과 IP 주소
+</li>
+<li><strong>맡기는 일</strong>: 통계 서버까지 안전하게 연결
+</li>
+<li><strong>국가</strong>: 미국, 유럽경제지역
+</li>
+<li><strong>보관 기간</strong>: Cloudflare가 정한 기간
+</li>
+<li><strong>연락처와 방침</strong>: privacyquestions@cloudflare.com, <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare 방침</a>
+</li></ul>
+<h3>Google LLC</h3>
+<ul>
+<li><strong>보내는 정보</strong>: 광고 정보(2-5)
+</li>
+<li><strong>쓰는 이유</strong>: 광고, 분석, 부정 이용 방지
+</li>
+<li><strong>국가</strong>: 미국 등 Google 서버가 있는 국가
+</li>
+<li><strong>보관 기간</strong>: Google이 정한 기간
+</li>
+<li><strong>연락처와 방침</strong>: <a href="https://policies.google.com/privacy?hl=ko">Google 방침</a>에서 확인할 수 있습니다.
+</li></ul>
+<h3>네이버클라우드 주식회사, 네이버 주식회사</h3>
+<ul>
+<li><strong>보내는 정보</strong>: 지도 정보(2-6)
+</li>
+<li><strong>쓰는 이유</strong>: 지도 표시, 지도 서비스 운영과 품질 개선
+</li>
+<li><strong>국가</strong>: 대한민국
+</li>
+<li><strong>보관 기간</strong>: 두 회사가 정한 기간
+</li>
+<li><strong>연락처와 방침</strong>: 2-6의 두 방침에서 확인할 수 있습니다.
+</li></ul>
+<h3>외국으로 보내는 것을 원하지 않을 때</h3>
+<p>위치 권한을 끄면 휴대폰의 현재 위치를 쓰지 않습니다. 하지만 화장실 찾기, 사용 기록, 광고는 위 회사를 거치므로 모든 전송을 막으려면 앱을 삭제해야 합니다.</p>
+<h3>다른 앱을 열 때</h3>
+<p>길 안내를 누르면 고른 지도 앱이나 웹사이트에 화장실의 위치와 이름을 넘길 수 있습니다. 휴대폰의 현재 위치는 넘기지 않습니다. 앱 평가 창은 Google Play가 보여 주며, 적은 평가는 앱에 전달되지 않습니다.</p>
+<h2>4. 언제, 어떻게 지우나요</h2>
+<ul>
+<li>사용 기록과 제보는 보관 기간 1년이 지나면 운영자가 서버에서 직접 지웁니다. 자동으로 지우는 기능은 아직 없습니다.
+</li>
+<li>통계 서버의 백업에 있는 사본은 원본을 지운 뒤 약 14일 안에 지워집니다.
+</li>
+<li>휴대폰에 저장한 정보는 앱을 삭제하면 지워집니다. Google 백업에 있는 사본은 Google 계정의 백업 설정에서 지울 수 있습니다.
+</li></ul>
+<h2>5. 직접 할 수 있는 일</h2>
+<ul>
+<li><strong>위치 권한 끄기</strong>: 휴대폰 설정의 앱 권한에서 언제든지 끌 수 있습니다.
+</li>
+<li><strong>광고 ID 바꾸기</strong>: 휴대폰 설정의 Google 광고 메뉴에서 광고 ID를 재설정하거나 삭제할 수 있습니다.
+</li>
+<li><strong>즐겨찾기와 내 화장실 지우기</strong>: 앱에서 지울 수 있습니다.
+</li>
+<li><strong>Google 백업 끄기</strong>: 휴대폰 설정에서 끌 수 있습니다.
+</li>
+<li><strong>열람, 정정, 삭제, 처리 정지 요청</strong>: 아래 이메일로 요청할 수 있습니다. 만 14세 미만 아동의 법정대리인도 요청할 수 있습니다.
+<ul>
+<li>제보: 화장실 이름, 제보한 날짜, 적은 내용을 알려 주시면 찾아서 처리합니다.
+</li>
+<li>사용 기록: 이름이나 연락처와 연결되어 있지 않고, 앱에서 설치 ID를 확인하는 기능도 아직 없습니다. 그래서 어느 기록이 요청하신 분의 것인지 찾지 못할 수 있습니다.
+</li></ul>
+</li></ul>
+<h2>6. 어떻게 보호하나요</h2>
+<ul>
+<li>화장실 정보 서버와 통계 서버로 보내는 정보는 암호화된 연결(HTTPS)로 보냅니다.
+</li>
+<li>내 화장실은 다른 앱이 읽을 수 없는 앱 전용 공간에 저장합니다.
+</li></ul>
+<h2>7. 아동의 개인정보</h2>
+<p>앱은 만 14세 미만 아동을 대상으로 하지 않으며, 아동의 개인정보를 일부러 모으지 않습니다.</p>
+<h2>8. 방침이 바뀌면</h2>
+<p>이 페이지에 바뀐 내용과 시행일을 알립니다. 중요한 변경은 Google Play의 업데이트 설명으로도 알립니다.</p>
+<p>2026년 4월 15일 방침에서 바뀐 점: 앱 사용 기록, 제보, 지도, 서버 접속 정보에 관한 설명을 추가했습니다. 위치 정보, 광고, 휴대폰 백업에 관한 설명을 실제 동작에 맞게 고쳤습니다.</p>
+<h2>9. 문의</h2>
+<ul>
+<li><strong>개인정보 보호책임자</strong>: 정종혁
+</li>
+<li><strong>이메일</strong>: chonghg22@gmail.com
+</li></ul>
+</main>
+</body>
+</html>
